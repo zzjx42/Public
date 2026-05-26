@@ -1,0 +1,16 @@
+{
+  "id": "5155096",
+  "name": "tubiao",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "42905921",
+      "name": "布偶猫",
+      "font_class": "buoumao",
+      "unicode": "e647",
+      "unicode_decimal": 58951
+    }
+  ]
+}
